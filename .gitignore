@@ -1,0 +1,39 @@
+# Node dependencies
+node_modules/
+
+# Vite build output
+dist/
+
+# Local environment files
+.env
+.env.*.local
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+
+# Mac specific
+*.swp
+
+# Temporary files
+*.tmp
+*.log
+
+# JetBrains
+*.iml
+
+# NPM package lock files
+package-lock.json
+
+# Optional npm cache directory
+.npm
